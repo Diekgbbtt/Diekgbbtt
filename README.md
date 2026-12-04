@@ -4,27 +4,22 @@
 
 - `Bug hunting`
 - `Contributing to the cybersecurity OSS ecosystem`
-- `CTFs`
-
-
-### Currently Learning 📚 
-- agentic systems safety & security 🤖
 
 ### Languages & Tools
 <p align="left">
-    <img alt="python"  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width=30px style="padding-right:20px;" hspace="7px" /> <img alt="java" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width=30px style="padding-right:20px;" hspace="7px" /> <img alt="fast API py framework" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width=30px style="padding-right:20px;" hspace="7px" /> <img alt="visual studio code IDE" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width=30px style="padding-right:20px; "hspace="7px" /> <img alt="kali linux" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kalilinux/kalilinux-original.svg" width=30px style="padding-right:20px;" hspace="7px" /> <img alt="linux ubuntu" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" width=30px style="padding-right:20px;" hspace="7px" /> <img alt="azure" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" width=30px style="padding-right:20px;" hspace="7px" /> <img alt="aws" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width=30px style="padding-right:20px;" hspace="7px" /> <img alt="github" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width=30px style="padding-right:20px; filter: invert(1);" hspace="7px" /> <img alt="docker" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width=30px style="padding-right:20px;" hspace="7px" /> <img alt="kubernetes" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-plain.svg" width=30px style="padding-right:20px;" hspace="7px" /> <img alt="bash" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" width=30px style="padding-right:20px;" hspace="7px" /> <img alt="nginx" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" width=30px style="padding-right:20px;" hspace="7px" />
+    <img alt="python"  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width=30px style="padding-right:20px;" hspace="7px"/> <img alt="go" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original-wordmark.svg" width=30px style="padding-right:20px;" hspace="7px"/>  <img alt="java" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width=30px style="padding-right:20px;" hspace="7px" /> <img alt="fast API py framework" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width=30px style="padding-right:20px;" hspace="7px" /> <img alt="visual studio code IDE" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width=30px style="padding-right:20px; "hspace="7px" /> <img alt="kali linux" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kalilinux/kalilinux-original.svg" width=30px style="padding-right:20px;" hspace="7px" /> <img alt="linux ubuntu" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" width=30px style="padding-right:20px;" hspace="7px" /> <img alt="azure" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" width=30px style="padding-right:20px;" hspace="7px" /> <img alt="github" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width=30px style="padding-right:20px; filter: invert(1);" hspace="7px" /> <img alt="docker" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width=30px style="padding-right:20px;" hspace="7px" /> <img alt="kubernetes" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-plain.svg" width=30px style="padding-right:20px;" hspace="7px" /> <img alt="bash" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" width=30px style="padding-right:20px;" hspace="7px" /> <img alt="nginx" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" width=30px style="padding-right:20px;" hspace="7px" />
 </p>
 
-### Some Relevant Projects
+### Active Projects 
 
-<a href="https://github.com/diekgbbtt/tlsscanner" target="_blank">
-    <img align="center" src="https://readme-update-coding-stats.vercel.app/api/pin?username=diekgbbtt&repo=tlsscanner&theme=algolia&border_radius=14&border_color=00BFFF" />
+<a href="https://github.com/Diekgbbtt/AIRTHE" target="_blank">
+    <img align="center" src="https://readme-update-coding-stats.vercel.app/api/pin?username=diekgbbtt&repo=AIRTHE&theme=algolia&border_radius=14&border_color=00BFFF" />
 </a>
 &nbsp;
 &nbsp;
 &nbsp;
-<a href="https://github.com/diekgbbtt/ransomcontrolorchestration" target="_blank">
-    <img align="center" src="https://readme-update-coding-stats.vercel.app/api/pin?username=diekgbbtt&repo=ransomcontrolorchestration&theme=algolia&border_radius=14&border_color=00BFFF" />
+<a href="https://github.com/Diekgbbtt/agentdojo" target="_blank">
+    <img align="center" src="https://readme-update-coding-stats.vercel.app/api/pin?username=diekgbbtt&repo=agentdojo&theme=algolia&border_radius=14&border_color=00BFFF" />
 </a> 
 
 ### Weekly Coding Stats
