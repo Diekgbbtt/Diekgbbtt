@@ -13,19 +13,19 @@
 ### Active Projects 
 
 <a href="https://github.com/Diekgbbtt/AIRTHE" target="_blank">
-    <img align="center" src="https://readme-update-coding-stats.vercel.app/api/pin?username=diekgbbtt&repo=AIRTHE&theme=algolia&border_radius=14&border_color=00BFFF" />
+    <img align="center" src="https://staging-bubble.com/api/pin?username=diekgbbtt&repo=AIRTHE&theme=algolia&border_radius=14&border_color=00BFFF" />
 </a>
 &nbsp;
 &nbsp;
 &nbsp;
 <a href="https://github.com/Diekgbbtt/agentdojo" target="_blank">
-    <img align="center" src="https://readme-update-coding-stats.vercel.app/api/pin?username=diekgbbtt&repo=agentdojo&theme=algolia&border_radius=14&border_color=00BFFF" />
+    <img align="center" src="https://staging-bubble.com/api/pin?username=diekgbbtt&repo=agentdojo&theme=algolia&border_radius=14&border_color=00BFFF" />
 </a> 
 
 ### Weekly Coding Stats
 
-![](https://readme-update-coding-stats.vercel.app/api/wakatime?username=diekgbbtt&layout=compact&theme=algolia&border_radius=14&hide_title=true&hide=bash,markdown,other,typescript,ipynb,text,ini,json,yaml&border_color=00BFFF)
+![](https://staging-bubble.com/api/wakatime?username=diekgbbtt&layout=compact&theme=algolia&border_radius=14&hide_title=true&hide=bash,markdown,other,typescript,ipynb,text,ini,json,yaml&border_color=00BFFF)
     
 ### Yearly Coding Stats
 
-![](https://readme-update-coding-stats.vercel.app/api/top-langs/?username=Diekgbbtt&layout=compact&theme=algolia&border_radius=14&hide_title=true&langs_count=5&hide=html,css,EJS,ipynb,typescript&exclude_repo=fss-se2-assignment,ITG-dev,github-profile-langstats&border_color=00BFFF&stats_format=bytes)
+![](https://staging-bubble.com/api/top-langs/?username=Diekgbbtt&layout=compact&theme=algolia&border_radius=14&hide_title=true&langs_count=5&hide=html,css,EJS,ipynb,typescript&exclude_repo=fss-se2-assignment,ITG-dev,github-profile-langstats&border_color=00BFFF&stats_format=bytes)
